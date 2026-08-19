@@ -16,13 +16,13 @@ That knowledge is the foundation, not the method. TUGBOAT doesn't apply a techni
 
 | Capability | Role | Purpose |
 |---|---|---|
-| **GRILLME** | Interrogate | Adversarial elicitation and pressure-testing of propositions, assumptions, requirements and decisions |
-| **ADHD** | Focus | Bounded execution, context discipline, explicit completion, resumability |
-| **CAVEMAN** | Simplify | Adaptive communication and cognitive simplification without simplifying the underlying analysis |
-| **COUNCIL** | Sanity check | Independent assurance of TUGBOAT's own conclusions before consequential advice is relied on |
-| **ROUNDS** | Learn + revise | Evidence-governed iterative improvement — no evidence, no material change |
+| **SOUNDING** | Interrogate | Adversarial elicitation and pressure-testing of propositions, assumptions, requirements and decisions |
+| **WATCH** | Focus | Bounded execution, context discipline, explicit completion, resumability |
+| **FOGHORN** | Simplify | Adaptive communication and cognitive simplification without simplifying the underlying analysis |
+| **HARBOURMASTER** | Sanity check | Independent assurance of TUGBOAT's own conclusions before consequential advice is relied on |
+| **TIDES** | Learn + revise | Evidence-governed iterative improvement — no evidence, no material change |
 
-Plus **UNKNOWNS** (what's missing), **TEACH** (mentoring and BA capability uplift), **HANDOFF** (continuity across sessions), and **INGEST** (token-efficient evidence access to whole documents without dumping them into context).
+Plus **UNCHARTED** (what's missing), **SHIPWRIGHT** (mentoring and BA capability uplift), **LOGBOOK** (continuity across sessions), and **HOLD** (token-efficient evidence access to whole documents without dumping them into context).
 
 ## What makes it different
 
