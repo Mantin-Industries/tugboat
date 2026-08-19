@@ -35,9 +35,13 @@ Plus **UNKNOWNS** (what's missing), **TEACH** (mentoring and BA capability uplif
 
 A BABOK chatbot. A BPMN syntax checker pretending to be a BA. A template generator. An artefact factory. An unquestioning requirements recorder. An AI that invents facts to close gaps. A "best-practice" machine that ignores context. A system that rewrites answers and calls that learning. A monolithic prompt containing everything it knows. A replacement for accountable human decision-makers.
 
+## Free vs paid
+
+The philosophy, operating model and reasoning above are shared openly — read them, learn from them, no strings attached. The working skill itself — the engineered instructions that make Claude actually perform as TUGBOAT — is a paid product.
+
 ## Get TUGBOAT
 
-TUGBOAT is a paid Claude Skill. Full package (all capabilities, ready to drop into Claude Code or Claude.ai): **link pending**.
+Full package (all capabilities, ready to drop into Claude Code or Claude.ai): **link pending**.
 
 ## Credits
 
