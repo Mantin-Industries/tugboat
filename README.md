@@ -43,7 +43,11 @@ The philosophy, operating model and reasoning above are shared openly. The worki
 
 ## Join the beta
 
-[How testers get the skill: to be confirmed.]
+[![Request beta access](docs/request-beta-access.svg)](FORM_LINK_TO_BE_ADDED)
+
+Ask for your own copy through the request form. You'll need a Google account: your copy is shared with you from Google Drive, so the form asks you to sign in to confirm your email. Each tester gets their own copy, licensed to them under the [TUGBOAT Beta Licence](docs/BETA-LICENCE.txt), which you accept on the form.
+
+We keep your name, email, role and that you accepted the licence, so we can send you your copy and contact you about the beta. We don't share them or publish them. To be removed, email [tugboat.feedback@gmail.com](mailto:tugboat.feedback@gmail.com).
 
 TUGBOAT works in Claude Code and Claude.ai.
 
