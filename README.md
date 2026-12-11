@@ -50,7 +50,7 @@ TUGBOAT works in Claude Code and Claude.ai.
 ## What we ask in return
 
 - Use TUGBOAT on real work, not just test prompts.
-- Tell us what worked, what didn't, and where it got something wrong: [feedback email to be confirmed].
+- Tell us what worked, what didn't, and where it got something wrong: [tugboat.feedback@gmail.com](mailto:tugboat.feedback@gmail.com).
 - Keep client and employer confidential information out of your feedback.
 
 ## Credits
