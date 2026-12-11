@@ -4,7 +4,7 @@
 
 A Claude Skill that behaves like a genuinely experienced Senior/Principal Business Analyst — not a BABOK chatbot, not a template generator, not an artefact factory. It understands the situation, establishes what is actually known, chooses the right analytical approach, works with people, challenges weak thinking, exposes missing information, produces defensible analysis, tests its own conclusions, and improves only when there's evidence the improvement is real.
 
-![TUGBOAT overview](docs/hook-diagram.png)
+![TUGBOAT: a real BA mindset. What it knows, how it works (SOUNDING, WATCH, FOGHORN, HARBOURMASTER, TIDES, UNCHARTED, SHIPWRIGHT, LOGBOOK, HOLD), what makes it different and what you get](docs/tugboat-overview.png)
 
 ## What it knows
 
