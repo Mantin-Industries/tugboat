@@ -49,7 +49,7 @@ Ask for your own copy through the request form. You'll need a Google account: yo
 
 We keep your name, email, role and that you accepted the licence, so we can send you your copy and contact you about the beta. We don't share them or publish them. To be removed, email [tugboat.feedback@gmail.com](mailto:tugboat.feedback@gmail.com).
 
-TUGBOAT works in Claude Code and Claude.ai.
+TUGBOAT works in Claude Code and Claude.ai. Once your copy arrives, follow the [install guide](docs/INSTALL.md).
 
 ## What we ask in return
 
