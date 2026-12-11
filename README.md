@@ -4,7 +4,7 @@
 
 A Claude Skill that behaves like a genuinely experienced Senior/Principal Business Analyst — not a BABOK chatbot, not a template generator, not an artefact factory. It understands the situation, establishes what is actually known, chooses the right analytical approach, works with people, challenges weak thinking, exposes missing information, produces defensible analysis, tests its own conclusions, and improves only when there's evidence the improvement is real.
 
-![TUGBOAT overview](docs/hook-diagram.png)
+![TUGBOAT: a real BA mindset. What it knows, how it works (SOUNDING, WATCH, FOGHORN, HARBOURMASTER, TIDES, UNCHARTED, SHIPWRIGHT, LOGBOOK, HOLD), what makes it different and what you get](docs/tugboat-overview.png)
 
 ## What it knows
 
@@ -35,13 +35,23 @@ Plus **UNCHARTED** (what's missing), **SHIPWRIGHT** (mentoring and BA capability
 
 A BABOK chatbot. A BPMN syntax checker pretending to be a BA. A template generator. An artefact factory. An unquestioning requirements recorder. An AI that invents facts to close gaps. A "best-practice" machine that ignores context. A system that rewrites answers and calls that learning. A monolithic prompt containing everything it knows. A replacement for accountable human decision-makers.
 
-## Free vs paid
+## Free beta
 
-The philosophy, operating model and reasoning above are shared openly — read them, learn from them, no strings attached. The working skill itself — the engineered instructions that make Claude actually perform as TUGBOAT — is a paid product.
+TUGBOAT is in free public beta. There's no charge: the price is your feedback.
 
-## Get TUGBOAT
+The philosophy, operating model and reasoning above are shared openly. The working skill, the engineered instructions that make Claude actually perform as TUGBOAT, is available to beta testers under the TUGBOAT Beta Licence.
 
-Full package (all capabilities, ready to drop into Claude Code or Claude.ai): **link pending**.
+## Join the beta
+
+[How testers get the skill: to be confirmed.]
+
+TUGBOAT works in Claude Code and Claude.ai.
+
+## What we ask in return
+
+- Use TUGBOAT on real work, not just test prompts.
+- Tell us what worked, what didn't, and where it got something wrong: [tugboat.feedback@gmail.com](mailto:tugboat.feedback@gmail.com).
+- Keep client and employer confidential information out of your feedback.
 
 ## Credits
 
@@ -49,4 +59,4 @@ The [Matt Pocock skills repository](https://github.com/mattpocock/skills) is an 
 
 ## License
 
-All rights reserved. See [LICENSE](LICENSE).
+The documentation in this repository is all rights reserved. See [LICENSE](LICENSE). The skill is provided under the TUGBOAT Beta Licence.
