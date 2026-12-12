@@ -43,7 +43,7 @@ The philosophy, operating model and reasoning above are shared openly. The worki
 
 ## Join the beta
 
-[![Request beta access](docs/request-beta-access.svg)](FORM_LINK_TO_BE_ADDED)
+[![Request beta access](docs/request-beta-access.svg)](https://docs.google.com/forms/d/e/1FAIpQLSdkdVd6n-SJs82h9uDiQv0cYmCoyD2-b3Nl1DBmIj74c5UaoQ/viewform)
 
 Ask for your own copy through the request form. You'll need a Google account: your copy is shared with you from Google Drive, so the form asks you to sign in to confirm your email. Each tester gets their own copy, licensed to them under the [TUGBOAT Beta Licence](docs/BETA-LICENCE.txt), which you accept on the form.
 
