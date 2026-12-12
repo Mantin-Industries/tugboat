@@ -1,0 +1,51 @@
+TUGBOAT Beta Licence (draft 0.1, 12 December 2026)
+
+Copyright (c) 2026 Martin Wittmann. All rights reserved.
+
+1. What this is. TUGBOAT is a Claude Skill offered free during a public
+   beta. There is no charge. The price is your feedback.
+
+2. What you may do. You may install and use TUGBOAT for your own work,
+   personal or professional, including work for clients, for as long as
+   the beta runs. You may adjust your own copy to suit how you work.
+
+3. What you may not do. You may not copy, share, publish, sell,
+   sublicense or give away the skill files or a modified version of
+   them. You may not use them to build a competing product or remove
+   this notice. Anyone else who wants TUGBOAT should join the beta and
+   get their own copy.
+
+4. Feedback. In return, you agree to give honest feedback on how TUGBOAT
+   performs on real work. You agree that the author may use, adapt and
+   build on your feedback in TUGBOAT and related work, without payment
+   to you. The author will not publish your name or quote you without
+   your permission. Do not include confidential client or employer
+   information in your feedback.
+
+5. Your work and your decisions. Work you produce with TUGBOAT is yours.
+   TUGBOAT supports analysis and does not replace accountable human
+   decision-makers. You remain responsible for the advice and decisions
+   you rely on.
+
+6. Beta software. TUGBOAT is provided as is during the beta. It may
+   contain errors, and it may change or stop at any time. To the extent
+   the law allows, the author gives no warranty and is not liable for
+   loss arising from its use. Nothing in this licence excludes rights
+   you have under the Australian Consumer Law that cannot be excluded.
+
+7. Claude. TUGBOAT runs on Claude. You need your own access to Claude
+   and must follow its terms of use.
+
+8. End of the beta. The author may end the beta or this licence with
+   30 days' notice to testers. The notice will say whether you may keep
+   using your copy. If you break this licence, your right to use
+   TUGBOAT ends immediately.
+
+9. Ownership. All rights in TUGBOAT stay with the author. This licence
+   gives you permission to use it, not ownership of it.
+
+10. Law. This licence is governed by the law of New South Wales,
+    Australia.
+
+Draft notice: plain-English draft, not legal advice. Have it checked
+before beta testers receive the skill.
