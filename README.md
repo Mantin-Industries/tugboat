@@ -6,7 +6,7 @@ A Claude Skill that behaves like a genuinely experienced Senior/Principal Busine
 
 ## What TUGBOAT does for you
 
-Think of TUGBOAT as the bumpers at the bowling alley. You still bowl. TUGBOAT keeps your analysis out of the gutter.
+Think of TUGBOAT as a second senior BA in the room. You still run the work. TUGBOAT checks it with you before anyone relies on it.
 
 - Know what's fact and what's assumption before you commit, so nothing reaches your stakeholders dressed up as certainty.
 - Find the gaps early. Missing information, untested assumptions and weak requirements show up before anyone else spots them.
