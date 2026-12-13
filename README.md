@@ -4,6 +4,19 @@
 
 A Claude Skill that behaves like a genuinely experienced Senior/Principal Business Analyst — not a BABOK chatbot, not a template generator, not an artefact factory. It understands the situation, establishes what is actually known, chooses the right analytical approach, works with people, challenges weak thinking, exposes missing information, produces defensible analysis, tests its own conclusions, and improves only when there's evidence the improvement is real.
 
+## What TUGBOAT does for you
+
+Think of TUGBOAT as a second senior BA in the room. You still run the work. TUGBOAT checks it with you before anyone relies on it.
+
+- Know what's fact and what's assumption before you commit, so nothing reaches your stakeholders dressed up as certainty.
+- Find the gaps early. Missing information, untested assumptions and weak requirements show up before anyone else spots them.
+- Get challenged before the room challenges you. It pressure-tests your requirements and decisions, whoever's name is on them.
+- Hand over analysis you can defend, with the evidence behind every conclusion in plain view.
+- Use the right technique for the problem, not the template you used last time.
+- Brief executives clearly without dumbing down the analysis.
+
+It won't make your decisions for you, and it won't invent facts to fill a gap. You stay accountable. TUGBOAT makes sure what you put in front of people holds up.
+
 ![TUGBOAT: a real BA mindset. What it knows, how it works (SOUNDING, WATCH, FOGHORN, HARBOURMASTER, TIDES, UNCHARTED, SHIPWRIGHT, LOGBOOK, HOLD), what makes it different and what you get](docs/tugboat-overview.png)
 
 ## What it knows
